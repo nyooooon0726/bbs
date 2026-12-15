@@ -9,7 +9,7 @@ Node.js + Expressで動作します。
 
 ### ① リポジトリを取得
 ```bash
-git clone https://github.com/YamaokaYuji/bbs.git
+git clone https://github.com/nyooooon0726/bbs.git
 cd bbs
 ```
 ### ② パッケージインストール
